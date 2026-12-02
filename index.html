@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EDIFICAD · Versiones de la página</title>
+<link rel="icon" href="media/icono.png">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; gap: 40px;
+         font-family: Inter, system-ui, sans-serif; background: #0b1730; color: #f2f4f8; padding: 40px 20px; }
+  main { max-width: 900px; width: 100%; }
+  h1 { font-size: clamp(1.6rem, 4vw, 2.6rem); margin: 0 0 8px; }
+  p { color: #9fb0c9; margin: 0 0 40px; }
+  .grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  a.card { display: block; padding: 28px; border: 1px solid #23365a; border-radius: 16px;
+           background: #101f3d; color: inherit; text-decoration: none; transition: .2s; }
+  a.card:hover { border-color: #4a7bd6; transform: translateY(-3px); }
+  a.card b { display: block; font-size: 1.25rem; margin-bottom: 6px; }
+  a.card span { color: #9fb0c9; font-size: .95rem; }
+  a.card i { display: inline-block; margin-top: 18px; font-style: normal; color: #7fa8ff; font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Versiones de la página</h1>
+  <p>Dos propuestas de diseño para revisar y comparar.</p>
+  <div class="grid">
+    <a class="card" href="mobbin.html">
+      <b>Propuesta A · Mobbin</b>
+      <span>Estilo limpio tipo producto digital, con ventana de video y tipografía Inter.</span>
+      <i>Abrir versión →</i>
+    </a>
+    <a class="card" href="vensa.html">
+      <b>Propuesta B · Vensa</b>
+      <span>Estilo editorial con serif Cormorant, fondos cálidos y animaciones al hacer scroll.</span>
+      <i>Abrir versión →</i>
+    </a>
+  </div>
+</main>
+</body>
+</html>
